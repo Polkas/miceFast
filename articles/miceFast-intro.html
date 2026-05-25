@@ -32,7 +32,7 @@
       </button>
       <span class="navbar-brand">
         <a class="navbar-link" href="../index.html">miceFast</a>
-        <span class="version label label-default" data-toggle="tooltip" data-placement="bottom" title="">0.9.1</span>
+        <span class="version label label-default" data-toggle="tooltip" data-placement="bottom" title="">0.9.1.9000</span>
       </span>
     </div>
 
@@ -72,7 +72,7 @@
                         <h4 data-toc-skip class="author">Maciej
 Nasinski</h4>
             
-            <h4 data-toc-skip class="date">2026-02-26</h4>
+            <h4 data-toc-skip class="date">2026-05-25</h4>
       
       <small class="dont-index">Source: <a href="https://github.com/Polkas/miceFast/blob/main/vignettes/miceFast-intro.Rmd" class="external-link"><code>vignettes/miceFast-intro.Rmd</code></a></small>
       <div class="hidden name"><code>miceFast-intro.Rmd</code></div>
@@ -320,7 +320,7 @@ allow for heteroscedasticity or survey designs.</p>
 </h3>
 <p>For right-skewed variables (like Ozone), use
 <code>logreg = TRUE</code> to impute on the log scale. The model fits on
-<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>log</mo><mrow><mo stretchy="true" form="prefix">(</mo><mi>y</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">\log(y)</annotation></semantics></math>
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi mathvariant="normal">log</mi><mo>⁡</mo></mrow><mo stretchy="false" form="prefix">(</mo><mi>y</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">\log(y)</annotation></semantics></math>
 and back-transforms the predictions:</p>
 <div class="sourceCode" id="cb11"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="fu"><a href="https://rdrr.io/r/utils/data.html" class="external-link">data</a></span><span class="op">(</span><span class="va">air_miss</span><span class="op">)</span></span>
@@ -343,7 +343,7 @@ and back-transforms the predictions:</p>
 <span><span class="co">##  Mean   : 42.13   Mean   : 41.12  </span></span>
 <span><span class="co">##  3rd Qu.: 63.25   3rd Qu.: 59.00  </span></span>
 <span><span class="co">##  Max.   :168.00   Max.   :168.00  </span></span>
-<span><span class="co">##  NA's   :37       NA's   :2</span></span></code></pre>
+<span><span class="co">##  NAs    :37       NAs    :2</span></span></code></pre>
 </div>
 <div class="section level3">
 <h3 id="using-column-position-indices">Using column position indices<a class="anchor" aria-label="anchor" href="#using-column-position-indices"></a>

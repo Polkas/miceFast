@@ -32,7 +32,7 @@
       </button>
       <span class="navbar-brand">
         <a class="navbar-link" href="../index.html">miceFast</a>
-        <span class="version label label-default" data-toggle="tooltip" data-placement="bottom" title="">0.9.1</span>
+        <span class="version label label-default" data-toggle="tooltip" data-placement="bottom" title="">0.9.1.9000</span>
       </span>
     </div>
 
@@ -73,7 +73,7 @@ with miceFast</h1>
                         <h4 data-toc-skip class="author">Maciej
 Nasinski</h4>
             
-            <h4 data-toc-skip class="date">2026-02-26</h4>
+            <h4 data-toc-skip class="date">2026-05-25</h4>
       
       <small class="dont-index">Source: <a href="https://github.com/Polkas/miceFast/blob/main/vignettes/missing-data-and-imputation.Rmd" class="external-link"><code>vignettes/missing-data-and-imputation.Rmd</code></a></small>
       <div class="hidden name"><code>missing-data-and-imputation.Rmd</code></div>
@@ -147,7 +147,7 @@ relationship between the data and the probability of missingness:</p>
 <p>A variable is <strong>MCAR</strong> when the probability of being
 missing is the same for all observations, regardless of both observed
 and unobserved values.</p>
-<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>R</mi><mo>=</mo><mn>0</mn><mo>∣</mo><msub><mi>Y</mi><mrow><mi>o</mi><mi>b</mi><mi>s</mi></mrow></msub><mo>,</mo><msub><mi>Y</mi><mrow><mi>m</mi><mi>i</mi><mi>s</mi></mrow></msub><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mi>P</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>R</mi><mo>=</mo><mn>0</mn><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">P(R = 0 \mid Y_{obs}, Y_{mis}) = P(R = 0)</annotation></semantics></math></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi>R</mi><mo>=</mo><mn>0</mn><mo>∣</mo><msub><mi>Y</mi><mrow><mi>o</mi><mi>b</mi><mi>s</mi></mrow></msub><mo>,</mo><msub><mi>Y</mi><mrow><mi>m</mi><mi>i</mi><mi>s</mi></mrow></msub><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi>R</mi><mo>=</mo><mn>0</mn><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">P(R = 0 \mid Y_{obs}, Y_{mis}) = P(R = 0)</annotation></semantics></math></p>
 <p>where
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>R</mi><annotation encoding="application/x-tex">R</annotation></semantics></math>
 is the missingness indicator,
@@ -157,12 +157,14 @@ are the observed values, and
 are the missing values.</p>
 <p><strong>Example:</strong> A sensor fails at random intervals due to a
 hardware glitch unrelated to the measurements.</p>
-<p><strong>Testing for MCAR:</strong> MCAR is the only mechanism that
-can be tested from the observed data. Little’s (1988) test compares the
-means of observed values across different missingness patterns; a
-significant result rejects MCAR. However, failure to reject does not
-prove MCAR. The test has limited power, especially with small samples or
-few patterns. It is a necessary check, not a sufficient one.</p>
+<p><strong>Testing for MCAR:</strong></p>
+<p>Little’s (1988) test compares the means of observed values across
+different missingness patterns. The failure to reject does not prove
+MCAR. The Little’s test is not a satisfactory way to determine if a
+missingness is MCAR. For example, in the case of omitted variables. We
+always have to understand the missingness process. Moreover, the test
+has limited power, especially with small samples or few patterns. It is
+a necessary check, not a sufficient one.</p>
 <p><strong>Implications:</strong></p>
 <ul>
 <li>Complete-case analysis (listwise deletion) produces unbiased
@@ -178,7 +180,7 @@ but distort the variance and covariance structure.</li>
 <p>A variable is <strong>MAR</strong> when the probability of being
 missing depends on <strong>observed</strong> data but not on the missing
 values themselves, conditional on the observed data.</p>
-<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>R</mi><mo>=</mo><mn>0</mn><mo>∣</mo><msub><mi>Y</mi><mrow><mi>o</mi><mi>b</mi><mi>s</mi></mrow></msub><mo>,</mo><msub><mi>Y</mi><mrow><mi>m</mi><mi>i</mi><mi>s</mi></mrow></msub><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mi>P</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>R</mi><mo>=</mo><mn>0</mn><mo>∣</mo><msub><mi>Y</mi><mrow><mi>o</mi><mi>b</mi><mi>s</mi></mrow></msub><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">P(R = 0 \mid Y_{obs}, Y_{mis}) = P(R = 0 \mid Y_{obs})</annotation></semantics></math></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi>R</mi><mo>=</mo><mn>0</mn><mo>∣</mo><msub><mi>Y</mi><mrow><mi>o</mi><mi>b</mi><mi>s</mi></mrow></msub><mo>,</mo><msub><mi>Y</mi><mrow><mi>m</mi><mi>i</mi><mi>s</mi></mrow></msub><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi>R</mi><mo>=</mo><mn>0</mn><mo>∣</mo><msub><mi>Y</mi><mrow><mi>o</mi><mi>b</mi><mi>s</mi></mrow></msub><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">P(R = 0 \mid Y_{obs}, Y_{mis}) = P(R = 0 \mid Y_{obs})</annotation></semantics></math></p>
 <p><strong>Example:</strong> Patients with higher blood pressure
 (recorded) are less likely to return for a follow-up cholesterol
 measurement. Cholesterol is missing depending on blood pressure, not on
@@ -214,7 +216,7 @@ sparse predictor set may be MAR once the right covariates are included
 <p>A variable is <strong>MNAR</strong> when the probability of being
 missing depends on the <strong>unobserved</strong> (missing) value
 itself, even after conditioning on observed data.</p>
-<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>R</mi><mo>=</mo><mn>0</mn><mo>∣</mo><msub><mi>Y</mi><mrow><mi>o</mi><mi>b</mi><mi>s</mi></mrow></msub><mo>,</mo><msub><mi>Y</mi><mrow><mi>m</mi><mi>i</mi><mi>s</mi></mrow></msub><mo stretchy="true" form="postfix">)</mo></mrow><mo>≠</mo><mi>P</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>R</mi><mo>=</mo><mn>0</mn><mo>∣</mo><msub><mi>Y</mi><mrow><mi>o</mi><mi>b</mi><mi>s</mi></mrow></msub><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">P(R = 0 \mid Y_{obs}, Y_{mis}) \neq P(R = 0 \mid Y_{obs})</annotation></semantics></math></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi>R</mi><mo>=</mo><mn>0</mn><mo>∣</mo><msub><mi>Y</mi><mrow><mi>o</mi><mi>b</mi><mi>s</mi></mrow></msub><mo>,</mo><msub><mi>Y</mi><mrow><mi>m</mi><mi>i</mi><mi>s</mi></mrow></msub><mo stretchy="false" form="postfix">)</mo><mo>≠</mo><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi>R</mi><mo>=</mo><mn>0</mn><mo>∣</mo><msub><mi>Y</mi><mrow><mi>o</mi><mi>b</mi><mi>s</mi></mrow></msub><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">P(R = 0 \mid Y_{obs}, Y_{mis}) \neq P(R = 0 \mid Y_{obs})</annotation></semantics></math></p>
 <p><strong>Example:</strong> People with very high income are less
 likely to report their income in a survey. The missingness depends on
 the value that would have been reported.</p>
@@ -336,7 +338,7 @@ variance estimates. It captures the sampling variability that would be
 present even if there were no missing data.</p>
 <p><strong>Between-imputation variance</strong> (Rubin, 1987, eq.
 3.1.4):
-<math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>B</mi><mo>=</mo><mfrac><mn>1</mn><mrow><mi>m</mi><mo>−</mo><mn>1</mn></mrow></mfrac><munderover><mo>∑</mo><mrow><mi>j</mi><mo>=</mo><mn>1</mn></mrow><mi>m</mi></munderover><msup><mrow><mo stretchy="true" form="prefix">(</mo><msub><mover><mi>Q</mi><mo accent="true">̂</mo></mover><mi>j</mi></msub><mo>−</mo><mover><mi>Q</mi><mo accent="true">‾</mo></mover><mo stretchy="true" form="postfix">)</mo></mrow><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">B = \frac{1}{m-1} \sum_{j=1}^{m} (\hat{Q}_j - \bar{Q})^2</annotation></semantics></math></p>
+<math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>B</mi><mo>=</mo><mfrac><mn>1</mn><mrow><mi>m</mi><mo>−</mo><mn>1</mn></mrow></mfrac><munderover><mo>∑</mo><mrow><mi>j</mi><mo>=</mo><mn>1</mn></mrow><mi>m</mi></munderover><mo stretchy="false" form="prefix">(</mo><msub><mover><mi>Q</mi><mo accent="true">̂</mo></mover><mi>j</mi></msub><mo>−</mo><mover><mi>Q</mi><mo accent="true">‾</mo></mover><msup><mo stretchy="false" form="postfix">)</mo><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">B = \frac{1}{m-1} \sum_{j=1}^{m} (\hat{Q}_j - \bar{Q})^2</annotation></semantics></math></p>
 <p>This is the variance of the point estimates across imputations. It
 captures the extra uncertainty caused by not observing the missing
 values: if the imputations agree closely,
@@ -345,7 +347,7 @@ is small and missingness has little impact.</p>
 <p><strong>Total variance</strong> (Rubin, 1987, eq. 3.1.5):
 <math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>T</mi><mo>=</mo><mover><mi>U</mi><mo accent="true">‾</mo></mover><mo>+</mo><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>+</mo><mfrac><mn>1</mn><mi>m</mi></mfrac><mo stretchy="true" form="postfix">)</mo></mrow><mi>B</mi></mrow><annotation encoding="application/x-tex">T = \bar{U} + \left(1 + \frac{1}{m}\right) B</annotation></semantics></math></p>
 <p>The factor
-<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>+</mo><mn>1</mn><mi>/</mi><mi>m</mi><mo stretchy="true" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">(1 + 1/m)</annotation></semantics></math>
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>+</mo><mn>1</mn><mi>/</mi><mi>m</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">(1 + 1/m)</annotation></semantics></math>
 corrects for using a finite number of imputations rather than infinitely
 many. Inference (confidence intervals,
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>t</mi><annotation encoding="application/x-tex">t</annotation></semantics></math>-tests)
@@ -365,9 +367,9 @@ that accounts for both the finite
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>m</mi><annotation encoding="application/x-tex">m</annotation></semantics></math>
 and the fraction of information lost to missingness. Rubin’s (1987)
 large-sample approximation is:</p>
-<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ν</mi><mo>=</mo><mrow><mo stretchy="true" form="prefix">(</mo><mi>m</mi><mo>−</mo><mn>1</mn><mo stretchy="true" form="postfix">)</mo></mrow><msup><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>+</mo><mfrac><mn>1</mn><mi>r</mi></mfrac><mo stretchy="true" form="postfix">)</mo></mrow><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">\nu = (m - 1)\left(1 + \frac{1}{r}\right)^{2}</annotation></semantics></math></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ν</mi><mo>=</mo><mo stretchy="false" form="prefix">(</mo><mi>m</mi><mo>−</mo><mn>1</mn><mo stretchy="false" form="postfix">)</mo><msup><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>+</mo><mfrac><mn>1</mn><mi>r</mi></mfrac><mo stretchy="true" form="postfix">)</mo></mrow><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">\nu = (m - 1)\left(1 + \frac{1}{r}\right)^{2}</annotation></semantics></math></p>
 <p>where
-<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>r</mi><mo>=</mo><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>+</mo><mn>1</mn><mi>/</mi><mi>m</mi><mo stretchy="true" form="postfix">)</mo></mrow><mi>B</mi><mi>/</mi><mover><mi>U</mi><mo accent="true">‾</mo></mover></mrow><annotation encoding="application/x-tex">r = (1 + 1/m)B / \bar{U}</annotation></semantics></math>
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>r</mi><mo>=</mo><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>+</mo><mn>1</mn><mi>/</mi><mi>m</mi><mo stretchy="false" form="postfix">)</mo><mi>B</mi><mi>/</mi><mover><mi>U</mi><mo accent="true">‾</mo></mover></mrow><annotation encoding="application/x-tex">r = (1 + 1/m)B / \bar{U}</annotation></semantics></math>
 is the <strong>relative increase in variance</strong> (RIV) due to
 missingness (Rubin, 1987, eq. 3.1.7). When
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>r</mi><annotation encoding="application/x-tex">r</annotation></semantics></math>
@@ -377,18 +379,18 @@ is large and inference resembles the complete-data case.</p>
 <p>For small samples, Barnard and Rubin (1999) proposed an adjustment
 that also incorporates the complete-data degrees of freedom
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>ν</mi><mrow><mi>c</mi><mi>o</mi><mi>m</mi></mrow></msub><annotation encoding="application/x-tex">\nu_{com}</annotation></semantics></math>:</p>
-<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>ν</mi><mrow><mi>a</mi><mi>d</mi><mi>j</mi></mrow></msub><mo>=</mo><msup><mrow><mo stretchy="true" form="prefix">(</mo><mfrac><mn>1</mn><mi>ν</mi></mfrac><mo>+</mo><mfrac><mn>1</mn><msub><mover><mi>ν</mi><mo accent="true">̂</mo></mover><mrow><mi>o</mi><mi>b</mi><mi>s</mi></mrow></msub></mfrac><mo stretchy="true" form="postfix">)</mo></mrow><mrow><mo>−</mo><mn>1</mn></mrow></msup></mrow><annotation encoding="application/x-tex">\nu_{adj} = \left(\frac{1}{\nu} + \frac{1}{\hat{\nu}_{obs}}\right)^{-1}</annotation></semantics></math></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>ν</mi><mrow><mi>a</mi><mi>d</mi><mi>j</mi></mrow></msub><mo>=</mo><msup><mrow><mo stretchy="true" form="prefix">(</mo><mfrac><mn>1</mn><mi>ν</mi></mfrac><mo>+</mo><mfrac><mn>1</mn><msub><mover><mi>ν</mi><mo accent="true">̂</mo></mover><mrow><mi>o</mi><mi>b</mi><mi>s</mi></mrow></msub></mfrac><mo stretchy="true" form="postfix">)</mo></mrow><mrow><mi>−</mi><mn>1</mn></mrow></msup></mrow><annotation encoding="application/x-tex">\nu_{adj} = \left(\frac{1}{\nu} + \frac{1}{\hat{\nu}_{obs}}\right)^{-1}</annotation></semantics></math></p>
 <p>where
-<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mover><mi>ν</mi><mo accent="true">̂</mo></mover><mrow><mi>o</mi><mi>b</mi><mi>s</mi></mrow></msub><mo>=</mo><msub><mi>ν</mi><mrow><mi>c</mi><mi>o</mi><mi>m</mi></mrow></msub><mrow><mo stretchy="true" form="prefix">(</mo><msub><mi>ν</mi><mrow><mi>c</mi><mi>o</mi><mi>m</mi></mrow></msub><mo>+</mo><mn>1</mn><mo stretchy="true" form="postfix">)</mo></mrow><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>−</mo><mi>γ</mi><mo stretchy="true" form="postfix">)</mo></mrow><mi>/</mi><mrow><mo stretchy="true" form="prefix">(</mo><msub><mi>ν</mi><mrow><mi>c</mi><mi>o</mi><mi>m</mi></mrow></msub><mo>+</mo><mn>3</mn><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">\hat{\nu}_{obs} = \nu_{com}(\nu_{com} + 1)(1 - \gamma) / (\nu_{com} + 3)</annotation></semantics></math>
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mover><mi>ν</mi><mo accent="true">̂</mo></mover><mrow><mi>o</mi><mi>b</mi><mi>s</mi></mrow></msub><mo>=</mo><msub><mi>ν</mi><mrow><mi>c</mi><mi>o</mi><mi>m</mi></mrow></msub><mo stretchy="false" form="prefix">(</mo><msub><mi>ν</mi><mrow><mi>c</mi><mi>o</mi><mi>m</mi></mrow></msub><mo>+</mo><mn>1</mn><mo stretchy="false" form="postfix">)</mo><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>−</mo><mi>γ</mi><mo stretchy="false" form="postfix">)</mo><mi>/</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>ν</mi><mrow><mi>c</mi><mi>o</mi><mi>m</mi></mrow></msub><mo>+</mo><mn>3</mn><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">\hat{\nu}_{obs} = \nu_{com}(\nu_{com} + 1)(1 - \gamma) / (\nu_{com} + 3)</annotation></semantics></math>
 and
-<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>γ</mi><mo>=</mo><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>+</mo><mn>1</mn><mi>/</mi><mi>m</mi><mo stretchy="true" form="postfix">)</mo></mrow><mi>B</mi><mi>/</mi><mi>T</mi></mrow><annotation encoding="application/x-tex">\gamma = (1 + 1/m)B / T</annotation></semantics></math>
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>γ</mi><mo>=</mo><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>+</mo><mn>1</mn><mi>/</mi><mi>m</mi><mo stretchy="false" form="postfix">)</mo><mi>B</mi><mi>/</mi><mi>T</mi></mrow><annotation encoding="application/x-tex">\gamma = (1 + 1/m)B / T</annotation></semantics></math>
 is the <strong>proportion of total variance</strong> due to missingness
 (denoted
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>λ</mi><annotation encoding="application/x-tex">\lambda</annotation></semantics></math>
 in the output of <code><a href="../reference/pool.html">pool()</a></code>). This adjusted
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>ν</mi><mrow><mi>a</mi><mi>d</mi><mi>j</mi></mrow></msub><annotation encoding="application/x-tex">\nu_{adj}</annotation></semantics></math>
 is always
-<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>≤</mo><mo>min</mo><mrow><mo stretchy="true" form="prefix">(</mo><mi>ν</mi><mo>,</mo><msub><mi>ν</mi><mrow><mi>c</mi><mi>o</mi><mi>m</mi></mrow></msub><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">\leq \min(\nu, \nu_{com})</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>≤</mo><mrow><mi mathvariant="normal">min</mi><mo>⁡</mo></mrow><mo stretchy="false" form="prefix">(</mo><mi>ν</mi><mo>,</mo><msub><mi>ν</mi><mrow><mi>c</mi><mi>o</mi><mi>m</mi></mrow></msub><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">\leq \min(\nu, \nu_{com})</annotation></semantics></math>,
 producing more conservative inference when the sample is small.
 <code><a href="../reference/pool.html">pool()</a></code> applies this adjustment automatically when
 <code><a href="https://rdrr.io/r/stats/df.residual.html" class="external-link">df.residual()</a></code> is available from the fitted models.</p>
@@ -400,13 +402,13 @@ producing more conservative inference when the sample is small.
 <li>
 <strong><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>λ</mi><annotation encoding="application/x-tex">\lambda</annotation></semantics></math>
 (lambda):</strong> Proportion of total variance due to missingness:
-<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>λ</mi><mo>=</mo><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>+</mo><mn>1</mn><mi>/</mi><mi>m</mi><mo stretchy="true" form="postfix">)</mo></mrow><mi>B</mi><mi>/</mi><mi>T</mi></mrow><annotation encoding="application/x-tex">\lambda = (1 + 1/m)B / T</annotation></semantics></math>.</li>
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>λ</mi><mo>=</mo><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>+</mo><mn>1</mn><mi>/</mi><mi>m</mi><mo stretchy="false" form="postfix">)</mo><mi>B</mi><mi>/</mi><mi>T</mi></mrow><annotation encoding="application/x-tex">\lambda = (1 + 1/m)B / T</annotation></semantics></math>.</li>
 <li>
 <strong>FMI:</strong> Fraction of missing information, approximating
 the loss of information due to missing data.</li>
 <li>
 <strong>RIV:</strong> Relative increase in variance:
-<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>r</mi><mo>=</mo><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>+</mo><mn>1</mn><mi>/</mi><mi>m</mi><mo stretchy="true" form="postfix">)</mo></mrow><mi>B</mi><mi>/</mi><mover><mi>U</mi><mo accent="true">‾</mo></mover></mrow><annotation encoding="application/x-tex">r = (1 + 1/m)B / \bar{U}</annotation></semantics></math>.</li>
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>r</mi><mo>=</mo><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>+</mo><mn>1</mn><mi>/</mi><mi>m</mi><mo stretchy="false" form="postfix">)</mo><mi>B</mi><mi>/</mi><mover><mi>U</mi><mo accent="true">‾</mo></mover></mrow><annotation encoding="application/x-tex">r = (1 + 1/m)B / \bar{U}</annotation></semantics></math>.</li>
 </ul>
 </div>
 <div class="section level4">
@@ -414,7 +416,7 @@ the loss of information due to missing data.</li>
 </h4>
 <p>Each imputed dataset is a draw from the posterior predictive
 distribution
-<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mrow><mo stretchy="true" form="prefix">(</mo><msub><mi>Y</mi><mrow><mi>m</mi><mi>i</mi><mi>s</mi></mrow></msub><mo>∣</mo><msub><mi>Y</mi><mrow><mi>o</mi><mi>b</mi><mi>s</mi></mrow></msub><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">P(Y_{mis} \mid Y_{obs})</annotation></semantics></math>.
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>Y</mi><mrow><mi>m</mi><mi>i</mi><mi>s</mi></mrow></msub><mo>∣</mo><msub><mi>Y</mi><mrow><mi>o</mi><mi>b</mi><mi>s</mi></mrow></msub><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">P(Y_{mis} \mid Y_{obs})</annotation></semantics></math>.
 The between-imputation variance
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>B</mi><annotation encoding="application/x-tex">B</annotation></semantics></math>
 captures the additional uncertainty from not knowing the missing values.
@@ -1086,7 +1088,7 @@ properly reflects both sources of uncertainty.</p>
 imputations the efficiency relative to
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>m</mi><mo>=</mo><mi>∞</mi></mrow><annotation encoding="application/x-tex">m = \infty</annotation></semantics></math>
 is approximately
-<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>+</mo><mi>λ</mi><mi>/</mi><mi>m</mi><mo stretchy="true" form="postfix">)</mo></mrow><mrow><mo>−</mo><mn>1</mn></mrow></msup><annotation encoding="application/x-tex">(1 + \lambda/m)^{-1}</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>+</mo><mi>λ</mi><mi>/</mi><mi>m</mi><msup><mo stretchy="false" form="postfix">)</mo><mrow><mi>−</mi><mn>1</mn></mrow></msup></mrow><annotation encoding="application/x-tex">(1 + \lambda/m)^{-1}</annotation></semantics></math>,
 where
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>λ</mi><annotation encoding="application/x-tex">\lambda</annotation></semantics></math>
 is the FMI. The original recommendation of

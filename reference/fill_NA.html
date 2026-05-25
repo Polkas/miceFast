@@ -19,7 +19,7 @@ Quantitative models were built under Rcpp packages and the C++ library Armadillo
       </button>
       <span class="navbar-brand">
         <a class="navbar-link" href="../index.html">miceFast</a>
-        <span class="version label label-default" data-toggle="tooltip" data-placement="bottom" title="">0.9.1</span>
+        <span class="version label label-default" data-toggle="tooltip" data-placement="bottom" title="">0.9.1.9000</span>
       </span>
     </div>
 
@@ -145,6 +145,9 @@ and for the lms models if number of independent variables is smaller than number
 <span class="r-msg co"><span class="r-pr">#&gt;</span> The following objects are masked from ‘package:dplyr’:</span>
 <span class="r-msg co"><span class="r-pr">#&gt;</span> </span>
 <span class="r-msg co"><span class="r-pr">#&gt;</span>     between, first, last</span>
+<span class="r-msg co"><span class="r-pr">#&gt;</span> The following object is masked from ‘package:base’:</span>
+<span class="r-msg co"><span class="r-pr">#&gt;</span> </span>
+<span class="r-msg co"><span class="r-pr">#&gt;</span>     %notin%</span>
 <span class="r-in"><span></span></span>
 <span class="r-in"><span><span class="fu"><a href="https://rdrr.io/r/utils/data.html" class="external-link">data</a></span><span class="op">(</span><span class="va">air_miss</span><span class="op">)</span></span></span>
 <span class="r-in"><span></span></span>
@@ -308,160 +311,160 @@ and for the lms models if number of independent variables is smaller than number
 <span class="r-out co"><span class="r-pr">#&gt;</span> 151    14     191 14.3   75  28         1   151 1.0024673      9   (140,210]</span>
 <span class="r-out co"><span class="r-pr">#&gt;</span> 152    18     131  8.0   76  29         1   152 0.9968826      9    (70,140]</span>
 <span class="r-out co"><span class="r-pr">#&gt;</span> 153    20     223 11.5   68  30         1   153 1.0056592      9   (210,280]</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span>     Ozone_chac   Ozone_f Ozone_high  Ozone_imp</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 1      (40,60]   (40,60]      FALSE  41.000000</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 2      (20,40]   (20,40]      FALSE  36.000000</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 3       (0,20]    (0,20]      FALSE  12.000000</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 4       (0,20]    (0,20]      FALSE  18.000000</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 5         &lt;NA&gt;      &lt;NA&gt;         NA         NA</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 6      (20,40]   (20,40]      FALSE  28.000000</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 7      (20,40]   (20,40]      FALSE  23.000000</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 8       (0,20]    (0,20]      FALSE  19.000000</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 9       (0,20]    (0,20]      FALSE   8.000000</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 10        &lt;NA&gt;      &lt;NA&gt;         NA  31.124953</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 11      (0,20]    (0,20]      FALSE   7.000000</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 12      (0,20]    (0,20]      FALSE  16.000000</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 13      (0,20]    (0,20]      FALSE  11.000000</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 14      (0,20]    (0,20]      FALSE  14.000000</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 15      (0,20]    (0,20]      FALSE  18.000000</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 16      (0,20]    (0,20]      FALSE  14.000000</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 17     (20,40]   (20,40]      FALSE  34.000000</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 18      (0,20]    (0,20]      FALSE   6.000000</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 19     (20,40]   (20,40]      FALSE  30.000000</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 20      (0,20]    (0,20]      FALSE  11.000000</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 21      (0,20]    (0,20]      FALSE   1.000000</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 22      (0,20]    (0,20]      FALSE  11.000000</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 23      (0,20]    (0,20]      FALSE   4.000000</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 24     (20,40]   (20,40]      FALSE  32.000000</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 25        &lt;NA&gt;      &lt;NA&gt;         NA -63.716975</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 26        &lt;NA&gt;      &lt;NA&gt;         NA  14.310568</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 27        &lt;NA&gt;      &lt;NA&gt;         NA         NA</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 28     (20,40]   (20,40]      FALSE  23.000000</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 29     (40,60]   (40,60]       TRUE  45.000000</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 30   (100,120] (100,120]       TRUE 115.000000</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 31     (20,40]   (20,40]      FALSE  37.000000</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 32        &lt;NA&gt;      &lt;NA&gt;         NA  24.987382</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 33        &lt;NA&gt;      &lt;NA&gt;         NA  47.794673</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 34        &lt;NA&gt;      &lt;NA&gt;         NA  24.201507</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 35        &lt;NA&gt;      &lt;NA&gt;         NA  72.776342</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 36        &lt;NA&gt;      &lt;NA&gt;         NA  64.607265</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 37        &lt;NA&gt;      &lt;NA&gt;         NA  44.348397</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 38     (20,40]   (20,40]      FALSE  29.000000</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 39        &lt;NA&gt;      &lt;NA&gt;         NA  55.381153</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 40     (60,80]   (60,80]       TRUE  71.000000</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 41     (20,40]   (20,40]      FALSE  39.000000</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 42        &lt;NA&gt;      &lt;NA&gt;         NA  39.614555</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 43        &lt;NA&gt;      &lt;NA&gt;         NA  89.518648</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 44     (20,40]   (20,40]      FALSE  23.000000</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 45        &lt;NA&gt;      &lt;NA&gt;         NA  49.647783</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 46        &lt;NA&gt;      &lt;NA&gt;         NA  40.016245</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 47     (20,40]   (20,40]      FALSE  21.000000</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 48     (20,40]   (20,40]      FALSE  37.000000</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 49      (0,20]    (0,20]      FALSE  20.000000</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 50      (0,20]    (0,20]      FALSE  12.000000</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 51      (0,20]    (0,20]      FALSE  13.000000</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 52        &lt;NA&gt;      &lt;NA&gt;         NA  50.310951</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 53        &lt;NA&gt;      &lt;NA&gt;         NA 107.855017</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 54        &lt;NA&gt;      &lt;NA&gt;         NA  98.714671</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 55        &lt;NA&gt;      &lt;NA&gt;         NA  45.341713</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 56        &lt;NA&gt;      &lt;NA&gt;         NA  29.479901</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 57        &lt;NA&gt;      &lt;NA&gt;         NA  77.108448</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 58        &lt;NA&gt;      &lt;NA&gt;         NA  31.494130</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 59        &lt;NA&gt;      &lt;NA&gt;         NA  17.710995</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 60        &lt;NA&gt;      &lt;NA&gt;         NA   3.467952</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 61        &lt;NA&gt;      &lt;NA&gt;         NA  19.729031</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 62   (120,140] (120,140]       TRUE 135.000000</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 63     (40,60]   (40,60]       TRUE  49.000000</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 64     (20,40]   (20,40]      FALSE  32.000000</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 65        &lt;NA&gt;      &lt;NA&gt;         NA  49.361794</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 66     (60,80]   (60,80]       TRUE  64.000000</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 67     (20,40]   (20,40]      FALSE  40.000000</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 68     (60,80]   (60,80]       TRUE  77.000000</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 69    (80,100]  (80,100]       TRUE  97.000000</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 70    (80,100]  (80,100]       TRUE  97.000000</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 71    (80,100]  (80,100]       TRUE  85.000000</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 72        &lt;NA&gt;      &lt;NA&gt;         NA  31.954823</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 73      (0,20]    (0,20]      FALSE  10.000000</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 74     (20,40]   (20,40]      FALSE  27.000000</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 75        &lt;NA&gt;      &lt;NA&gt;         NA  47.292303</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 76      (0,20]    (0,20]      FALSE   7.000000</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 77     (40,60]   (40,60]       TRUE  48.000000</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 78     (20,40]   (20,40]      FALSE  35.000000</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 79     (60,80]   (60,80]       TRUE  61.000000</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 80     (60,80]   (60,80]       TRUE  79.000000</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 81     (60,80]   (60,80]       TRUE  63.000000</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 82      (0,20]    (0,20]      FALSE  16.000000</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 83        &lt;NA&gt;      &lt;NA&gt;         NA  51.585814</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 84        &lt;NA&gt;      &lt;NA&gt;         NA  42.635715</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 85     (60,80]   (60,80]       TRUE  80.000000</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 86   (100,120] (100,120]       TRUE 108.000000</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 87      (0,20]    (0,20]      FALSE  20.000000</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 88     (40,60]   (40,60]       TRUE  52.000000</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 89    (80,100]  (80,100]       TRUE  82.000000</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 90     (40,60]   (40,60]       TRUE  50.000000</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 91     (60,80]   (60,80]       TRUE  64.000000</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 92     (40,60]   (40,60]       TRUE  59.000000</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 93     (20,40]   (20,40]      FALSE  39.000000</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 94      (0,20]    (0,20]      FALSE   9.000000</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 95      (0,20]    (0,20]      FALSE  16.000000</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 96     (60,80]   (60,80]       TRUE  78.000000</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 97     (20,40]   (20,40]      FALSE  35.000000</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 98     (60,80]   (60,80]       TRUE  66.000000</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 99   (120,140] (120,140]       TRUE 122.000000</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 100   (80,100]  (80,100]       TRUE  89.000000</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 101  (100,120] (100,120]       TRUE 110.000000</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 102       &lt;NA&gt;      &lt;NA&gt;         NA  86.062910</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 103       &lt;NA&gt;      &lt;NA&gt;         NA  45.822671</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 104    (40,60]   (40,60]       TRUE  44.000000</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 105    (20,40]   (20,40]      FALSE  28.000000</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 106    (60,80]   (60,80]       TRUE  65.000000</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 107       &lt;NA&gt;      &lt;NA&gt;         NA  31.096150</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 108    (20,40]   (20,40]      FALSE  22.000000</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 109    (40,60]   (40,60]       TRUE  59.000000</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 110    (20,40]   (20,40]      FALSE  23.000000</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 111    (20,40]   (20,40]      FALSE  31.000000</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 112    (40,60]   (40,60]       TRUE  44.000000</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 113    (20,40]   (20,40]      FALSE  21.000000</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 114     (0,20]    (0,20]      FALSE   9.000000</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 115       &lt;NA&gt;      &lt;NA&gt;         NA  29.801207</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 116    (40,60]   (40,60]       TRUE  45.000000</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 117       &lt;NA&gt;      &lt;NA&gt;       TRUE 168.000000</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 118    (60,80]   (60,80]       TRUE  73.000000</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 119       &lt;NA&gt;      &lt;NA&gt;         NA  83.070172</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 120    (60,80]   (60,80]       TRUE  76.000000</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 121  (100,120] (100,120]       TRUE 118.000000</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 122   (80,100]  (80,100]       TRUE  84.000000</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 123   (80,100]  (80,100]       TRUE  85.000000</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 124   (80,100]  (80,100]       TRUE  96.000000</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 125    (60,80]   (60,80]       TRUE  78.000000</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 126    (60,80]   (60,80]       TRUE  73.000000</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 127   (80,100]  (80,100]       TRUE  91.000000</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 128    (40,60]   (40,60]       TRUE  47.000000</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 129    (20,40]   (20,40]      FALSE  32.000000</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 130     (0,20]    (0,20]      FALSE  20.000000</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 131    (20,40]   (20,40]      FALSE  23.000000</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 132    (20,40]   (20,40]      FALSE  21.000000</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 133    (20,40]   (20,40]      FALSE  24.000000</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 134    (40,60]   (40,60]       TRUE  44.000000</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 135    (20,40]   (20,40]      FALSE  21.000000</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 136    (20,40]   (20,40]      FALSE  28.000000</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 137     (0,20]    (0,20]      FALSE   9.000000</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 138     (0,20]    (0,20]      FALSE  13.000000</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 139    (40,60]   (40,60]       TRUE  46.000000</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 140     (0,20]    (0,20]      FALSE  18.000000</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 141     (0,20]    (0,20]      FALSE  13.000000</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 142    (20,40]   (20,40]      FALSE  24.000000</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 143     (0,20]    (0,20]      FALSE  16.000000</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 144     (0,20]    (0,20]      FALSE  13.000000</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 145    (20,40]   (20,40]      FALSE  23.000000</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 146    (20,40]   (20,40]      FALSE  36.000000</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 147     (0,20]    (0,20]      FALSE   7.000000</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 148     (0,20]    (0,20]      FALSE  14.000000</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 149    (20,40]   (20,40]      FALSE  30.000000</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 150       &lt;NA&gt;      &lt;NA&gt;         NA   9.602626</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 151     (0,20]    (0,20]      FALSE  14.000000</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 152     (0,20]    (0,20]      FALSE  18.000000</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 153     (0,20]    (0,20]      FALSE  20.000000</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span>     Ozone_chac   Ozone_f Ozone_high   Ozone_imp</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 1      (40,60]   (40,60]      FALSE  41.0000000</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 2      (20,40]   (20,40]      FALSE  36.0000000</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 3       (0,20]    (0,20]      FALSE  12.0000000</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 4       (0,20]    (0,20]      FALSE  18.0000000</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 5         &lt;NA&gt;      &lt;NA&gt;         NA          NA</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 6      (20,40]   (20,40]      FALSE  28.0000000</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 7      (20,40]   (20,40]      FALSE  23.0000000</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 8       (0,20]    (0,20]      FALSE  19.0000000</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 9       (0,20]    (0,20]      FALSE   8.0000000</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 10        &lt;NA&gt;      &lt;NA&gt;         NA  56.7815873</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 11      (0,20]    (0,20]      FALSE   7.0000000</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 12      (0,20]    (0,20]      FALSE  16.0000000</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 13      (0,20]    (0,20]      FALSE  11.0000000</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 14      (0,20]    (0,20]      FALSE  14.0000000</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 15      (0,20]    (0,20]      FALSE  18.0000000</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 16      (0,20]    (0,20]      FALSE  14.0000000</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 17     (20,40]   (20,40]      FALSE  34.0000000</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 18      (0,20]    (0,20]      FALSE   6.0000000</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 19     (20,40]   (20,40]      FALSE  30.0000000</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 20      (0,20]    (0,20]      FALSE  11.0000000</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 21      (0,20]    (0,20]      FALSE   1.0000000</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 22      (0,20]    (0,20]      FALSE  11.0000000</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 23      (0,20]    (0,20]      FALSE   4.0000000</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 24     (20,40]   (20,40]      FALSE  32.0000000</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 25        &lt;NA&gt;      &lt;NA&gt;         NA  -4.7959989</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 26        &lt;NA&gt;      &lt;NA&gt;         NA -12.1489078</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 27        &lt;NA&gt;      &lt;NA&gt;         NA          NA</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 28     (20,40]   (20,40]      FALSE  23.0000000</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 29     (40,60]   (40,60]       TRUE  45.0000000</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 30   (100,120] (100,120]       TRUE 115.0000000</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 31     (20,40]   (20,40]      FALSE  37.0000000</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 32        &lt;NA&gt;      &lt;NA&gt;         NA  67.3176826</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 33        &lt;NA&gt;      &lt;NA&gt;         NA  17.7629003</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 34        &lt;NA&gt;      &lt;NA&gt;         NA   2.2156425</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 35        &lt;NA&gt;      &lt;NA&gt;         NA  17.3820441</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 36        &lt;NA&gt;      &lt;NA&gt;         NA  71.5757061</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 37        &lt;NA&gt;      &lt;NA&gt;         NA  -2.6037558</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 38     (20,40]   (20,40]      FALSE  29.0000000</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 39        &lt;NA&gt;      &lt;NA&gt;         NA  65.6370614</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 40     (60,80]   (60,80]       TRUE  71.0000000</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 41     (20,40]   (20,40]      FALSE  39.0000000</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 42        &lt;NA&gt;      &lt;NA&gt;         NA  64.9672037</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 43        &lt;NA&gt;      &lt;NA&gt;         NA  89.8931827</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 44     (20,40]   (20,40]      FALSE  23.0000000</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 45        &lt;NA&gt;      &lt;NA&gt;         NA  17.1275631</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 46        &lt;NA&gt;      &lt;NA&gt;         NA  30.8326301</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 47     (20,40]   (20,40]      FALSE  21.0000000</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 48     (20,40]   (20,40]      FALSE  37.0000000</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 49      (0,20]    (0,20]      FALSE  20.0000000</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 50      (0,20]    (0,20]      FALSE  12.0000000</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 51      (0,20]    (0,20]      FALSE  13.0000000</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 52        &lt;NA&gt;      &lt;NA&gt;         NA  63.7331667</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 53        &lt;NA&gt;      &lt;NA&gt;         NA  83.7609020</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 54        &lt;NA&gt;      &lt;NA&gt;         NA  71.9697985</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 55        &lt;NA&gt;      &lt;NA&gt;         NA  58.8755690</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 56        &lt;NA&gt;      &lt;NA&gt;         NA  67.4943783</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 57        &lt;NA&gt;      &lt;NA&gt;         NA  62.8497266</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 58        &lt;NA&gt;      &lt;NA&gt;         NA   8.5243888</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 59        &lt;NA&gt;      &lt;NA&gt;         NA   0.4886877</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 60        &lt;NA&gt;      &lt;NA&gt;         NA  33.1112835</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 61        &lt;NA&gt;      &lt;NA&gt;         NA  69.3409355</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 62   (120,140] (120,140]       TRUE 135.0000000</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 63     (40,60]   (40,60]       TRUE  49.0000000</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 64     (20,40]   (20,40]      FALSE  32.0000000</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 65        &lt;NA&gt;      &lt;NA&gt;         NA  21.5639331</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 66     (60,80]   (60,80]       TRUE  64.0000000</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 67     (20,40]   (20,40]      FALSE  40.0000000</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 68     (60,80]   (60,80]       TRUE  77.0000000</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 69    (80,100]  (80,100]       TRUE  97.0000000</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 70    (80,100]  (80,100]       TRUE  97.0000000</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 71    (80,100]  (80,100]       TRUE  85.0000000</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 72        &lt;NA&gt;      &lt;NA&gt;         NA  49.4322097</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 73      (0,20]    (0,20]      FALSE  10.0000000</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 74     (20,40]   (20,40]      FALSE  27.0000000</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 75        &lt;NA&gt;      &lt;NA&gt;         NA  18.2405450</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 76      (0,20]    (0,20]      FALSE   7.0000000</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 77     (40,60]   (40,60]       TRUE  48.0000000</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 78     (20,40]   (20,40]      FALSE  35.0000000</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 79     (60,80]   (60,80]       TRUE  61.0000000</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 80     (60,80]   (60,80]       TRUE  79.0000000</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 81     (60,80]   (60,80]       TRUE  63.0000000</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 82      (0,20]    (0,20]      FALSE  16.0000000</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 83        &lt;NA&gt;      &lt;NA&gt;         NA  65.4437058</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 84        &lt;NA&gt;      &lt;NA&gt;         NA  19.2155439</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 85     (60,80]   (60,80]       TRUE  80.0000000</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 86   (100,120] (100,120]       TRUE 108.0000000</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 87      (0,20]    (0,20]      FALSE  20.0000000</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 88     (40,60]   (40,60]       TRUE  52.0000000</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 89    (80,100]  (80,100]       TRUE  82.0000000</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 90     (40,60]   (40,60]       TRUE  50.0000000</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 91     (60,80]   (60,80]       TRUE  64.0000000</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 92     (40,60]   (40,60]       TRUE  59.0000000</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 93     (20,40]   (20,40]      FALSE  39.0000000</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 94      (0,20]    (0,20]      FALSE   9.0000000</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 95      (0,20]    (0,20]      FALSE  16.0000000</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 96     (60,80]   (60,80]       TRUE  78.0000000</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 97     (20,40]   (20,40]      FALSE  35.0000000</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 98     (60,80]   (60,80]       TRUE  66.0000000</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 99   (120,140] (120,140]       TRUE 122.0000000</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 100   (80,100]  (80,100]       TRUE  89.0000000</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 101  (100,120] (100,120]       TRUE 110.0000000</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 102       &lt;NA&gt;      &lt;NA&gt;         NA  44.3287071</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 103       &lt;NA&gt;      &lt;NA&gt;         NA  65.3438278</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 104    (40,60]   (40,60]       TRUE  44.0000000</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 105    (20,40]   (20,40]      FALSE  28.0000000</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 106    (60,80]   (60,80]       TRUE  65.0000000</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 107       &lt;NA&gt;      &lt;NA&gt;         NA  19.3817955</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 108    (20,40]   (20,40]      FALSE  22.0000000</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 109    (40,60]   (40,60]       TRUE  59.0000000</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 110    (20,40]   (20,40]      FALSE  23.0000000</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 111    (20,40]   (20,40]      FALSE  31.0000000</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 112    (40,60]   (40,60]       TRUE  44.0000000</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 113    (20,40]   (20,40]      FALSE  21.0000000</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 114     (0,20]    (0,20]      FALSE   9.0000000</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 115       &lt;NA&gt;      &lt;NA&gt;         NA  39.8213713</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 116    (40,60]   (40,60]       TRUE  45.0000000</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 117       &lt;NA&gt;      &lt;NA&gt;       TRUE 168.0000000</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 118    (60,80]   (60,80]       TRUE  73.0000000</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 119       &lt;NA&gt;      &lt;NA&gt;         NA  63.0404629</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 120    (60,80]   (60,80]       TRUE  76.0000000</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 121  (100,120] (100,120]       TRUE 118.0000000</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 122   (80,100]  (80,100]       TRUE  84.0000000</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 123   (80,100]  (80,100]       TRUE  85.0000000</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 124   (80,100]  (80,100]       TRUE  96.0000000</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 125    (60,80]   (60,80]       TRUE  78.0000000</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 126    (60,80]   (60,80]       TRUE  73.0000000</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 127   (80,100]  (80,100]       TRUE  91.0000000</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 128    (40,60]   (40,60]       TRUE  47.0000000</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 129    (20,40]   (20,40]      FALSE  32.0000000</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 130     (0,20]    (0,20]      FALSE  20.0000000</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 131    (20,40]   (20,40]      FALSE  23.0000000</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 132    (20,40]   (20,40]      FALSE  21.0000000</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 133    (20,40]   (20,40]      FALSE  24.0000000</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 134    (40,60]   (40,60]       TRUE  44.0000000</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 135    (20,40]   (20,40]      FALSE  21.0000000</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 136    (20,40]   (20,40]      FALSE  28.0000000</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 137     (0,20]    (0,20]      FALSE   9.0000000</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 138     (0,20]    (0,20]      FALSE  13.0000000</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 139    (40,60]   (40,60]       TRUE  46.0000000</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 140     (0,20]    (0,20]      FALSE  18.0000000</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 141     (0,20]    (0,20]      FALSE  13.0000000</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 142    (20,40]   (20,40]      FALSE  24.0000000</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 143     (0,20]    (0,20]      FALSE  16.0000000</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 144     (0,20]    (0,20]      FALSE  13.0000000</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 145    (20,40]   (20,40]      FALSE  23.0000000</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 146    (20,40]   (20,40]      FALSE  36.0000000</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 147     (0,20]    (0,20]      FALSE   7.0000000</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 148     (0,20]    (0,20]      FALSE  14.0000000</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 149    (20,40]   (20,40]      FALSE  30.0000000</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 150       &lt;NA&gt;      &lt;NA&gt;         NA  41.9594013</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 151     (0,20]    (0,20]      FALSE  14.0000000</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 152     (0,20]    (0,20]      FALSE  18.0000000</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 153     (0,20]    (0,20]      FALSE  20.0000000</span>
 <span class="r-in"><span></span></span>
 <span class="r-in"><span><span class="co"># dplyr: categorical variable with LDA</span></span></span>
 <span class="r-in"><span><span class="va">air_miss</span> <span class="op"><a href="https://magrittr.tidyverse.org/reference/pipe.html" class="external-link">%&gt;%</a></span></span></span>
@@ -834,7 +837,7 @@ and for the lms models if number of independent variables is smaller than number
 <span class="r-out co"><span class="r-pr">#&gt;</span>   5:        &lt;NA&gt;       &lt;NA&gt;    &lt;NA&gt;         NA        NA</span>
 <span class="r-out co"><span class="r-pr">#&gt;</span>  ---                                                    </span>
 <span class="r-out co"><span class="r-pr">#&gt;</span> 149:   (140,210]    (20,40] (20,40]      FALSE  30.00000</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 150:   (140,210]       &lt;NA&gt;    &lt;NA&gt;         NA  15.84315</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 150:   (140,210]       &lt;NA&gt;    &lt;NA&gt;         NA  27.23721</span>
 <span class="r-out co"><span class="r-pr">#&gt;</span> 151:   (140,210]     (0,20]  (0,20]      FALSE  14.00000</span>
 <span class="r-out co"><span class="r-pr">#&gt;</span> 152:    (70,140]     (0,20]  (0,20]      FALSE  18.00000</span>
 <span class="r-out co"><span class="r-pr">#&gt;</span> 153:   (210,280]     (0,20]  (0,20]      FALSE  20.00000</span>
@@ -868,7 +871,7 @@ and for the lms models if number of independent variables is smaller than number
 <span class="r-out co"><span class="r-pr">#&gt;</span>   5:        &lt;NA&gt;       &lt;NA&gt;    &lt;NA&gt;         NA        NA     102.995</span>
 <span class="r-out co"><span class="r-pr">#&gt;</span>  ---                                                                </span>
 <span class="r-out co"><span class="r-pr">#&gt;</span> 149:   (140,210]    (20,40] (20,40]      FALSE  30.00000     193.000</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> 150:   (140,210]       &lt;NA&gt;    &lt;NA&gt;         NA  15.84315     145.000</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> 150:   (140,210]       &lt;NA&gt;    &lt;NA&gt;         NA  27.23721     145.000</span>
 <span class="r-out co"><span class="r-pr">#&gt;</span> 151:   (140,210]     (0,20]  (0,20]      FALSE  14.00000     191.000</span>
 <span class="r-out co"><span class="r-pr">#&gt;</span> 152:    (70,140]     (0,20]  (0,20]      FALSE  18.00000     131.000</span>
 <span class="r-out co"><span class="r-pr">#&gt;</span> 153:   (210,280]     (0,20]  (0,20]      FALSE  20.00000     223.000</span>

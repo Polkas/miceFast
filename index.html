@@ -33,7 +33,7 @@
       </button>
       <span class="navbar-brand">
         <a class="navbar-link" href="index.html">miceFast</a>
-        <span class="version label label-default" data-toggle="tooltip" data-placement="bottom" title="">0.9.1</span>
+        <span class="version label label-default" data-toggle="tooltip" data-placement="bottom" title="">0.9.1.9000</span>
       </span>
     </div>
 
@@ -234,41 +234,41 @@ The package includes convenient helper functions compatible with <strong>data.ta
 <col width="18%">
 <col width="81%">
 </colgroup>
-<thead><tr class="header">
+<thead><tr>
 <th>Function</th>
 <th>Description</th>
 </tr></thead>
 <tbody>
-<tr class="odd">
+<tr>
 <td><code>new(miceFast)</code></td>
 <td>Creates an OOP instance with numerous imputation methods (see the vignette).</td>
 </tr>
-<tr class="even">
+<tr>
 <td><code><a href="reference/fill_NA.html">fill_NA()</a></code></td>
 <td>Single imputation: <code>lda</code>, <code>lm_pred</code>, <code>lm_bayes</code>, <code>lm_noise</code>.</td>
 </tr>
-<tr class="odd">
+<tr>
 <td><code><a href="reference/fill_NA_N.html">fill_NA_N()</a></code></td>
 <td>
 <code>lm_bayes</code>/<code>lm_noise</code>: averages <em>k</em> draws. <code>pmm</code>: samples from <em>k</em> nearest observed values (works for both continuous and categorical).</td>
 </tr>
-<tr class="even">
+<tr>
 <td><code><a href="reference/pool.html">pool()</a></code></td>
 <td>Pools estimates from <em>m</em> imputed datasets using Rubin’s rules. Works with any model that has <code><a href="https://rdrr.io/r/stats/coef.html" class="external-link">coef()</a></code> and <code><a href="https://rdrr.io/r/stats/vcov.html" class="external-link">vcov()</a></code>.</td>
 </tr>
-<tr class="odd">
+<tr>
 <td><code><a href="reference/VIF.html">VIF()</a></code></td>
 <td>Computes Variance Inflation Factors.</td>
 </tr>
-<tr class="even">
+<tr>
 <td><code><a href="reference/naive_fill_NA.html">naive_fill_NA()</a></code></td>
 <td>Performs automatic, naive imputations.</td>
 </tr>
-<tr class="odd">
+<tr>
 <td><code><a href="reference/compare_imp.html">compare_imp()</a></code></td>
 <td>Compares imputations vs. original data.</td>
 </tr>
-<tr class="even">
+<tr>
 <td><code><a href="reference/upset_NA.html">upset_NA()</a></code></td>
 <td>Visualizes NA structure using an UpSet plot.</td>
 </tr>
