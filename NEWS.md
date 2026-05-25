@@ -1,3 +1,7 @@
+# miceFast 0.9.1.9000
+
+* Update the Little test description in the missing data and imputation vignette.
+
 # miceFast 0.9.1
 
 ## Bug fixes

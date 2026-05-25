@@ -76,11 +76,12 @@ $Y_{mis}$ are the missing values.
 to the measurements.
 
 **Testing for MCAR:**
-MCAR is the only mechanism that can be tested from the observed data.
+
 Little's (1988) test compares the means of observed values across
-different missingness patterns; a significant result rejects MCAR.
-However, failure to reject does not prove MCAR. The test has limited
-power, especially with small samples or few patterns. It is a necessary
+different missingness patterns. The failure to reject does not prove MCAR. 
+The Little's test is not a satisfactory way to determine if a missingness is MCAR. 
+For example, in the case of omitted variables. We always have to understand the missingness process.
+Moreover, the test has limited power, especially with small samples or few patterns. It is a necessary
 check, not a sufficient one.
 
 **Implications:**
