@@ -7,7 +7,7 @@ TODO.md
 ^docs$
 ^\.devcontainer$
 ^pkgdown$
-.*\.png
+^inst/extdata/images$
 ^doc$
 ^Meta$
 ^\.github$

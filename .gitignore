@@ -12,3 +12,4 @@ Meta
 Rplots.pdf
 *.Rcheck/
 inst/doc/
+/.quarto/
