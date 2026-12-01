@@ -137,7 +137,7 @@ Check the vignette for more details of implementing these methods.</p>
     <h2>Examples</h2>
     <div class="sourceCode"><pre class="sourceCode r"><code><span class="r-in"><span><span class="co">#showClass("Rcpp_miceFast")</span></span></span>
 <span class="r-in"><span><span class="fu">show</span><span class="op">(</span><span class="va">miceFast</span><span class="op">)</span></span></span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> C++ class 'miceFast' &lt;0x6000012d3200&gt;</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> C++ class 'miceFast' &lt;0xc76b54000&gt;</span>
 <span class="r-out co"><span class="r-pr">#&gt;</span> Constructors:</span>
 <span class="r-out co"><span class="r-pr">#&gt;</span>     miceFast()</span>
 <span class="r-out co"><span class="r-pr">#&gt;</span> </span>
@@ -164,13 +164,13 @@ Check the vignette for more details of implementing these methods.</p>
 <span class="r-out co"><span class="r-pr">#&gt;</span>            </span>
 <span class="r-out co"><span class="r-pr">#&gt;</span>      bool is_sorted_byg()  </span>
 <span class="r-out co"><span class="r-pr">#&gt;</span>            </span>
-<span class="r-out co"><span class="r-pr">#&gt;</span>      void set_data(arma::Mat&lt;double&gt;)  </span>
+<span class="r-out co"><span class="r-pr">#&gt;</span>      void set_data(Rcpp::Matrix&lt;14, Rcpp::PreserveStorage&gt;)  </span>
 <span class="r-out co"><span class="r-pr">#&gt;</span>            </span>
-<span class="r-out co"><span class="r-pr">#&gt;</span>      void set_g(arma::Col&lt;double&gt;)  </span>
+<span class="r-out co"><span class="r-pr">#&gt;</span>      void set_g(Rcpp::NumericVector)  </span>
 <span class="r-out co"><span class="r-pr">#&gt;</span>            </span>
 <span class="r-out co"><span class="r-pr">#&gt;</span>      void set_ridge(double)  </span>
 <span class="r-out co"><span class="r-pr">#&gt;</span>            </span>
-<span class="r-out co"><span class="r-pr">#&gt;</span>      void set_w(arma::Col&lt;double&gt;)  </span>
+<span class="r-out co"><span class="r-pr">#&gt;</span>      void set_w(Rcpp::NumericVector)  </span>
 <span class="r-out co"><span class="r-pr">#&gt;</span>            </span>
 <span class="r-out co"><span class="r-pr">#&gt;</span>      void sort_byg()  </span>
 <span class="r-out co"><span class="r-pr">#&gt;</span>            </span>
@@ -181,7 +181,7 @@ Check the vignette for more details of implementing these methods.</p>
 <span class="r-out co"><span class="r-pr">#&gt;</span>      std::__1::vector&lt;int, std::__1::allocator&lt;int&gt;&gt; which_updated()  </span>
 <span class="r-out co"><span class="r-pr">#&gt;</span>            </span>
 <span class="r-in"><span><span class="fu">new</span><span class="op">(</span><span class="va">miceFast</span><span class="op">)</span></span></span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> C++ object &lt;0x131099350&gt; of class 'miceFast' &lt;0x6000012d3200&gt;</span>
+<span class="r-out co"><span class="r-pr">#&gt;</span> C++ object &lt;0xc6f531c00&gt; of class 'miceFast' &lt;0xc76b54000&gt;</span>
 </code></pre></div>
     </div>
   </div>
@@ -196,7 +196,7 @@ Check the vignette for more details of implementing these methods.</p>
 </div>
 
 <div class="pkgdown">
-  <p></p><p>Site built with <a href="https://pkgdown.r-lib.org/" class="external-link">pkgdown</a> 2.2.0.9000.</p>
+  <p></p><p>Site built with <a href="https://pkgdown.r-lib.org/" class="external-link">pkgdown</a> 2.2.1.9000.</p>
 </div>
 
       </footer></div>

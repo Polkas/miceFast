@@ -1,7 +1,7 @@
 pandoc: 3.8.3
-pkgdown: 2.2.0.9000
-pkgdown_sha: a6abe43ed48e58b1de42eba5e5541a5b6c46b46f
+pkgdown: 2.2.1.9000
+pkgdown_sha: f69b62a7e74b58b42170284b6f3f56c674e7a3f8
 articles:
   miceFast-intro: miceFast-intro.html
   missing-data-and-imputation: missing-data-and-imputation.html
-last_built: 2026-05-25T16:19Z
+last_built: 2026-12-01T07:55Z
