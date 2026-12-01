@@ -80,8 +80,12 @@
 </h2>
 <p><strong>miceFast</strong> provides fast methods for imputing missing data, leveraging an object-oriented programming paradigm and optimized linear algebra routines.<br>
 The package includes convenient helper functions compatible with <strong>data.table</strong>, <strong>dplyr</strong>, and other popular R packages.</p>
-<p>Major speed improvements occur when:<br>
-- Using a <strong>grouping variable</strong>, where the data is automatically sorted by group, significantly reducing computation time. - Performing <strong>multiple imputations</strong>, by evaluating the underlying quantitative model only once for multiple draws. - Running <strong>Predictive Mean Matching (PMM)</strong>, thanks to presorting and binary search.</p>
+<p>Major speed improvements occur when:</p>
+<ul>
+<li>Using a <strong>grouping variable</strong>, where the data is automatically sorted by group, significantly reducing computation time.</li>
+<li>Performing <strong>multiple imputations</strong>, by evaluating the underlying quantitative model only once for multiple draws.</li>
+<li>Running <strong>Predictive Mean Matching (PMM)</strong>, thanks to presorting and binary search.</li>
+</ul>
 <p>For performance details, see <code>performance_validity.R</code> in the <code>extdata</code> folder.</p>
 <p><strong>Vignettes:</strong></p>
 <ul>
