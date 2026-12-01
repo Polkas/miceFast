@@ -49,6 +49,70 @@ testthat::test_that("set_w/get_w", {
   rm(model)
 })
 
+testthat::test_that("temporary setter inputs survive garbage collection and replacement", {
+  expected <- cbind(y = as.numeric(seq_len(200)), intercept = 1)
+  expected[c(10, 110), 1] <- NA_real_
+  expected_groups <- rep(c(1, 2), each = 100)
+  expected_weights <- rep(c(1, 2), 100)
+  model <- new(miceFast)
+
+  for (i in seq_len(2)) {
+    model$set_data(expected + 0)
+    model$set_g(expected_groups + 0)
+    model$set_w(expected_weights + 0)
+    gc()
+    churn <- lapply(seq_len(100), function(i) numeric(length(expected)))
+
+    testthat::expect_identical(model$get_data(), unname(expected))
+    testthat::expect_identical(as.vector(model$get_g()), expected_groups)
+    testthat::expect_identical(as.vector(model$get_w()), expected_weights)
+    predictions <- model$impute("lm_pred", 1, 2)$imputations
+    testthat::expect_true(all(is.finite(predictions)))
+    testthat::expect_equal(predictions[-c(10, 110)], expected[-c(10, 110), 1])
+  }
+})
+
+testthat::test_that("small setter inputs survive removal of their R bindings", {
+  model <- new(miceFast)
+  mat <- cbind(c(1, NA_real_, 3, 4), 1)
+  wt <- rep(1, 4)
+  model$set_data(mat)
+  model$set_w(wt)
+  rm(mat, wt)
+  gc()
+
+  testthat::expect_identical(model$get_data(), cbind(c(1, NA_real_, 3, 4), 1))
+  testthat::expect_identical(as.vector(model$get_w()), rep(1, 4))
+  testthat::expect_equal(model$impute("lm_pred", 1, 2)$imputations[2], 8 / 3,
+                         tolerance = 1e-5)
+})
+
+testthat::test_that("integer setter inputs remain valid after coercion and collection", {
+  model <- new(miceFast)
+  model$set_data(cbind(seq_len(100), rep(1L, 100)))
+  model$set_g(rep(1:2, each = 50))
+  model$set_w(rep(1L, 100))
+  gc()
+
+  testthat::expect_identical(model$get_data(), cbind(as.numeric(seq_len(100)), 1))
+  testthat::expect_identical(as.vector(model$get_g()), rep(c(1, 2), each = 50))
+  testthat::expect_identical(as.vector(model$get_w()), rep(1, 100))
+})
+
+testthat::test_that("data setters preserve shared storage, including after replacement", {
+  model <- new(miceFast)
+  original <- matrix(0, 100, 2)
+  model$set_data(original)
+  model$update_var(1, rep(5, 100))
+  testthat::expect_identical(original[, 1], rep(5, 100))
+
+  replacement <- matrix(1, 100, 2)
+  model$set_data(replacement)
+  model$update_var(1, rep(7, 100))
+  testthat::expect_identical(replacement[, 1], rep(7, 100))
+  testthat::expect_identical(original[, 1], rep(5, 100))
+})
+
 testthat::test_that("get_index", {
   model <- new(miceFast)
   model$set_data(data) # providing by a reference

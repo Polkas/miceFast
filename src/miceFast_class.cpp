@@ -14,27 +14,32 @@ miceFast::~miceFast() {}
 // Data management
 // =========================================================================
 
-void miceFast::set_data(arma::mat &_x) {
-  x = arma::mat(_x.begin(), _x.n_rows, _x.n_cols, false, false);
+void miceFast::set_data(Rcpp::NumericMatrix _x) {
+  x_storage = _x;
+  x = arma::mat(x_storage.begin(), x_storage.nrow(), x_storage.ncol(), false, false);
   N_rows = x.n_rows;
   N_cols = x.n_cols;
   index = arma::regspace<arma::uvec>(1, N_rows);
 }
 
-void miceFast::set_g(arma::colvec &_g) {
+void miceFast::set_g(Rcpp::NumericVector _g) {
   if (x.is_empty()) Rcpp::stop("There is no data provided");
-  if (N_rows != _g.n_rows) Rcpp::stop("Wrong number of elements");
-  if (_g.has_nan()) Rcpp::stop("There are NA values for the grouping variable");
-  g = arma::colvec(_g.begin(), _g.n_rows, false, false);
+  arma::colvec g_view(_g.begin(), _g.size(), false, false);
+  if (N_rows != g_view.n_rows) Rcpp::stop("Wrong number of elements");
+  if (g_view.has_nan()) Rcpp::stop("There are NA values for the grouping variable");
+  g_storage = _g;
+  g = arma::colvec(g_storage.begin(), g_storage.size(), false, false);
   sorted = g.is_sorted();
 }
 
-void miceFast::set_w(arma::colvec &_w) {
+void miceFast::set_w(Rcpp::NumericVector _w) {
   if (x.is_empty()) Rcpp::stop("There is no data provided");
-  if (N_rows != _w.n_rows) Rcpp::stop("Wrong number of elements");
-  if (_w.has_nan()) Rcpp::stop("There are NA values for weights");
-  if (arma::any(_w < 0)) Rcpp::stop("There are negative values for the weights variable");
-  w = arma::colvec(_w.begin(), _w.n_rows, false, false);
+  arma::colvec w_view(_w.begin(), _w.size(), false, false);
+  if (N_rows != w_view.n_rows) Rcpp::stop("Wrong number of elements");
+  if (w_view.has_nan()) Rcpp::stop("There are NA values for weights");
+  if (arma::any(w_view < 0)) Rcpp::stop("There are negative values for the weights variable");
+  w_storage = _w;
+  w = arma::colvec(w_storage.begin(), w_storage.size(), false, false);
 }
 
 void miceFast::set_ridge(double _ridge) { ridge = _ridge; }

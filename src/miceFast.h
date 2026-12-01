@@ -10,6 +10,11 @@
 // =========================================================================
 
 class miceFast {
+  // Keep the R objects alive while Armadillo views borrow their memory.
+  Rcpp::NumericMatrix x_storage;
+  Rcpp::NumericVector g_storage;
+  Rcpp::NumericVector w_storage;
+
   arma::mat    x;          // data matrix
   arma::colvec g;          // grouping variable
   arma::colvec w;          // weight variable
@@ -49,9 +54,9 @@ public:
 
   // --- Data management ---
   void sortData_byg();
-  void set_data(arma::mat &_x);
-  void set_g(arma::colvec &_g);
-  void set_w(arma::colvec &_w);
+  void set_data(Rcpp::NumericMatrix _x);
+  void set_g(Rcpp::NumericVector _g);
+  void set_w(Rcpp::NumericVector _w);
   void set_ridge(double _ridge);
   void update_var(int posit_y, arma::vec impute);
 
